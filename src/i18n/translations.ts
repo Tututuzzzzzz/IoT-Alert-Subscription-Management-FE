@@ -1,0 +1,211 @@
+export const translations = {
+  en: {
+    // App
+    appName: 'IoT Alerts SaaS',
+
+    // Auth - Login
+    loginSubtitle: 'Sign in to view real-time metrics and manage alerts.',
+    username: 'Username',
+    usernamePlaceholder: 'Enter your username',
+    password: 'Password',
+    signIn: 'Sign In',
+    noAccount: "Don't have an account?",
+    signUp: 'Sign Up',
+    usernamePasswordRequired: 'Username and password are required',
+
+    // Auth - Register
+    registerSubtitle: 'Create an account to start monitoring your IoT devices.',
+    emailAddress: 'Email Address',
+    emailPlaceholder: 'name@example.com',
+    usernamePlaceholder2: 'Choose a username',
+    createAccount: 'Create Account',
+    alreadyAccount: 'Already have an account?',
+    allFieldsRequired: 'All fields are required',
+    invalidEmail: 'Please enter a valid email address',
+    passwordWeak: 'Password must be at least 8 characters with uppercase, lowercase, number and special character',
+
+    // Password strength
+    passwordStrength: 'Password strength',
+    weak: 'Weak',
+    fair: 'Fair',
+    strong: 'Strong',
+    veryStrong: 'Very Strong',
+    passwordRequirements: 'Min 8 chars · uppercase · lowercase · number · special char',
+
+    // Sidebar / Nav
+    dashboard: 'Dashboard',
+    devices: 'Devices',
+    billing: 'Billing',
+    signOut: 'Sign Out',
+
+    // Header
+    realtimeConnected: 'Realtime Connected',
+    offlineMode: 'Offline Mode',
+    alerts: 'Alerts',
+
+    // Dashboard
+    systemDashboard: 'System Dashboard',
+    dashboardSubtitle: 'Monitor IoT devices and realtime security anomalies.',
+    totalIncidents: 'Total Incidents',
+    criticalAlerts: 'Critical Alerts',
+    warningAnomalies: 'Warning Anomalies',
+    informationLogs: 'Information Logs',
+    activelyStreaming: 'Actively streaming live events',
+    wsOffline: 'WebSocket connection offline',
+    requiresAttention: 'Requires immediate attention',
+    metricsExceeding: 'Device metrics exceeding limits',
+    routineHeartbeat: 'Routine heartbeat signals',
+    incidentDistribution: 'Incident Threat Level Distribution',
+    incidentsByDevice: 'Incidents by Device',
+    noAlertsYet: 'No alerts received yet. Spark some alerts to view analytics!',
+    noActiveAnomalies: 'No active device anomalies.',
+    anomalyFeed: 'Anomaly Event Feed',
+    clearFeed: 'Clear Feed',
+    noActiveEvents: 'No active events in this scope.',
+    simulatorSandbox: 'Simulator Sandbox',
+    howToTest: 'How to test:',
+    simulatorDesc: 'Simulate your hardware IoT node to verify the real-time processing and pipeline logic (Spring Boot → Kafka → Redis → WebSockets).',
+    simulatorGuide: 'Create a device in the Devices section, copy its unique API Key, substitute it in YOUR_DEVICE_API_KEY, and fire the request in a terminal!',
+
+    // Devices
+    devicesTitle: 'Devices',
+    devicesSubtitle: 'Manage your registered IoT devices.',
+    registerDevice: 'Register Device',
+    deviceName: 'Device Name',
+    apiKey: 'API Key',
+    status: 'Status',
+    actions: 'Actions',
+    active: 'Active',
+    inactive: 'Inactive',
+    noDevices: 'No devices registered yet.',
+    deleteDevice: 'Delete device',
+    toggleDevice: 'Toggle status',
+    deviceNameLabel: 'Device Name',
+    deviceNamePlaceholder: 'e.g. Temperature Sensor 1',
+    cancel: 'Cancel',
+    register: 'Register',
+    confirmDelete: 'Confirm Delete',
+    confirmDeleteMsg: 'Are you sure you want to delete this device? This action cannot be undone.',
+    delete: 'Delete',
+
+    // Billing
+    billingTitle: 'Billing',
+    billingSubtitle: 'Manage your subscription plan.',
+    currentPlan: 'Current Plan',
+    free: 'Free',
+    premium: 'Premium',
+    upgradePrompt: 'Upgrade to Premium for unlimited devices and priority alerts.',
+    upgradePlan: 'Upgrade Plan',
+    cancelPlan: 'Cancel Plan',
+    confirmCancelPlan: 'Are you sure you want to cancel your Premium subscription?',
+    confirmCancel: 'Confirm Cancellation',
+    upgrading: 'Upgrading...',
+    cancelling: 'Cancelling...',
+  },
+  vi: {
+    // App
+    appName: 'IoT Alerts SaaS',
+
+    // Auth - Login
+    loginSubtitle: 'Đăng nhập để xem số liệu thời gian thực và quản lý cảnh báo.',
+    username: 'Tên đăng nhập',
+    usernamePlaceholder: 'Nhập tên đăng nhập',
+    password: 'Mật khẩu',
+    signIn: 'Đăng Nhập',
+    noAccount: 'Chưa có tài khoản?',
+    signUp: 'Đăng Ký',
+    usernamePasswordRequired: 'Vui lòng nhập tên đăng nhập và mật khẩu',
+
+    // Auth - Register
+    registerSubtitle: 'Tạo tài khoản để bắt đầu giám sát thiết bị IoT của bạn.',
+    emailAddress: 'Địa chỉ Email',
+    emailPlaceholder: 'ten@example.com',
+    usernamePlaceholder2: 'Chọn tên đăng nhập',
+    createAccount: 'Tạo Tài Khoản',
+    alreadyAccount: 'Đã có tài khoản?',
+    allFieldsRequired: 'Vui lòng điền đầy đủ thông tin',
+    invalidEmail: 'Địa chỉ email không hợp lệ',
+    passwordWeak: 'Mật khẩu phải có ít nhất 8 ký tự, bao gồm chữ hoa, chữ thường, số và ký tự đặc biệt',
+
+    // Password strength
+    passwordStrength: 'Độ mạnh mật khẩu',
+    weak: 'Yếu',
+    fair: 'Trung bình',
+    strong: 'Mạnh',
+    veryStrong: 'Rất mạnh',
+    passwordRequirements: 'Tối thiểu 8 ký tự · chữ hoa · chữ thường · số · ký tự đặc biệt',
+
+    // Sidebar / Nav
+    dashboard: 'Bảng Điều Khiển',
+    devices: 'Thiết Bị',
+    billing: 'Thanh Toán',
+    signOut: 'Đăng Xuất',
+
+    // Header
+    realtimeConnected: 'Đang kết nối thời gian thực',
+    offlineMode: 'Chế độ ngoại tuyến',
+    alerts: 'Cảnh Báo',
+
+    // Dashboard
+    systemDashboard: 'Bảng Điều Khiển Hệ Thống',
+    dashboardSubtitle: 'Giám sát thiết bị IoT và các bất thường bảo mật thời gian thực.',
+    totalIncidents: 'Tổng Sự Cố',
+    criticalAlerts: 'Cảnh Báo Nghiêm Trọng',
+    warningAnomalies: 'Cảnh Báo Bất Thường',
+    informationLogs: 'Nhật Ký Thông Tin',
+    activelyStreaming: 'Đang truyền sự kiện trực tiếp',
+    wsOffline: 'WebSocket ngắt kết nối',
+    requiresAttention: 'Cần xử lý ngay',
+    metricsExceeding: 'Chỉ số thiết bị vượt ngưỡng',
+    routineHeartbeat: 'Tín hiệu nhịp tim thường xuyên',
+    incidentDistribution: 'Phân Bổ Mức Độ Sự Cố',
+    incidentsByDevice: 'Sự Cố Theo Thiết Bị',
+    noAlertsYet: 'Chưa có cảnh báo nào. Gửi sự kiện để xem phân tích!',
+    noActiveAnomalies: 'Không có bất thường thiết bị nào.',
+    anomalyFeed: 'Luồng Sự Kiện Bất Thường',
+    clearFeed: 'Xóa Luồng',
+    noActiveEvents: 'Không có sự kiện nào trong phạm vi này.',
+    simulatorSandbox: 'Môi Trường Mô Phỏng',
+    howToTest: 'Cách kiểm tra:',
+    simulatorDesc: 'Mô phỏng node IoT phần cứng để xác minh xử lý thời gian thực (Spring Boot → Kafka → Redis → WebSockets).',
+    simulatorGuide: 'Tạo thiết bị trong mục Thiết Bị, sao chép API Key, thay vào YOUR_DEVICE_API_KEY và gửi request từ terminal!',
+
+    // Devices
+    devicesTitle: 'Thiết Bị',
+    devicesSubtitle: 'Quản lý các thiết bị IoT đã đăng ký.',
+    registerDevice: 'Đăng Ký Thiết Bị',
+    deviceName: 'Tên Thiết Bị',
+    apiKey: 'API Key',
+    status: 'Trạng Thái',
+    actions: 'Thao Tác',
+    active: 'Hoạt Động',
+    inactive: 'Tắt',
+    noDevices: 'Chưa có thiết bị nào được đăng ký.',
+    deleteDevice: 'Xóa thiết bị',
+    toggleDevice: 'Chuyển trạng thái',
+    deviceNameLabel: 'Tên Thiết Bị',
+    deviceNamePlaceholder: 'vd: Cảm Biến Nhiệt Độ 1',
+    cancel: 'Hủy',
+    register: 'Đăng Ký',
+    confirmDelete: 'Xác Nhận Xóa',
+    confirmDeleteMsg: 'Bạn có chắc muốn xóa thiết bị này? Hành động này không thể hoàn tác.',
+    delete: 'Xóa',
+
+    // Billing
+    billingTitle: 'Thanh Toán',
+    billingSubtitle: 'Quản lý gói dịch vụ của bạn.',
+    currentPlan: 'Gói Hiện Tại',
+    free: 'Miễn Phí',
+    premium: 'Premium',
+    upgradePrompt: 'Nâng cấp lên Premium để có thiết bị không giới hạn và cảnh báo ưu tiên.',
+    upgradePlan: 'Nâng Cấp Gói',
+    cancelPlan: 'Hủy Gói',
+    confirmCancelPlan: 'Bạn có chắc muốn hủy gói Premium không?',
+    confirmCancel: 'Xác Nhận Hủy',
+    upgrading: 'Đang nâng cấp...',
+    cancelling: 'Đang hủy...',
+  },
+} as const;
+
+export type Language = 'en' | 'vi';
+export type TranslationKey = keyof typeof translations.en;
